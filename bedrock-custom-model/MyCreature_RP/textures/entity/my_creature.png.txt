@@ -1,0 +1,3 @@
+Replace this with my_creature.png exported from Blockbench.
+
+In Blockbench: Paint your model, then File -> Export Texture.

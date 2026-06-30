@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "My Creature Behavior",
+    "description": "Behavior pack for custom Blockbench entity",
+    "uuid": "9fbf01f7-3e7c-489c-bffc-16ed886a21f4",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8686a77d-dbca-4716-bd7b-b801a8370ef0",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "238051cd-c8a6-4fd9-aa62-06b70287e55c",
+      "version": [1, 0, 0]
+    }
+  ]
+}
