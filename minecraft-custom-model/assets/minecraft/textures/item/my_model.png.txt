@@ -1,0 +1,4 @@
+Replace this file with my_model.png exported from Blockbench.
+
+Blockbench: File -> Export Texture (or bake texture from your painted model).
+Recommended size: 64x64 or 128x128 for items.
